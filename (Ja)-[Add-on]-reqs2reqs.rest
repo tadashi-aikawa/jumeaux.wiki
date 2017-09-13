@@ -1,0 +1,69 @@
+リクエストの内容を追加/変更/削除します。 request_ 
+
+https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/reqs2reqs
+
+.. section-numbering::
+.. contents::
+
+===
+add
+===
+
+リクエスト群の先頭に任意のリクエストを追加します。
+
+
+config
+======
+
+Usage
+-----
+
+`/api1` と `/api2` を先頭に追加
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.add
+      config:
+        reqs:
+          - path: /api1
+          - path: /api2
+
+`/api1` と `/api2` を末尾に追加
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.add
+      config:
+        location: tail
+        reqs:
+          - path: /api1
+          - path: /api2
+
+
+Definition
+----------
+
+
+.. list-table::
+   :widths: 15, 15, 20, 45, 15
+   :header-rows: 1
+
+   * - キー
+     - 型
+     - 説明
+     - 例
+     - default
+   * - reqs
+     - list[Request]
+     - リクエスト群
+     - Requestの定義は [request]_ を参照
+     - なし(必須)
+   * - location
+     - string
+     - 追加する位置
+     - | * head (先頭)
+       | * tail (末尾)
+     - head
+
+
+.. [#request] https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-log2reqs#id18
