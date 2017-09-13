@@ -31,16 +31,23 @@ Example
     /api/path
     /api/path2?key=hoge
 
-Restrictions
-------------
+Note
+----
 
 * pathとquery以外のパラメータは設定できません
+
 
 config
 ======
 
 Usage
 -----
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.plain
+
+入力ファイルのエンコーディングはEUC-JP
 
 .. code:: yml
 
@@ -56,6 +63,83 @@ Definition
    :widths: 15, 15, 15, 40, 15
 
    encoding, string, utf-8, 読みこみファイルのエンコーディング, euc-jp
+
+
+===
+csv
+===
+
+| CSV入力形式に対応しています。
+| ほぼ全ての項目を指定することができます。
+
+Input file format
+=================
+
+Definition
+----------
+
+.. csv-table::
+   :header: "Col", "型", "デフォルト値", "説明", "例"
+   :widths: 5, 15, 15, 30, 35
+
+   1, string, , タイトル, ex1
+   2, string, , path, /api
+   3, string, , query, a=1&b=2
+   4, string, , header, header1=1&header2=2
+
+
+Example
+-------
+
+.. code::
+
+    "title1","/path1","a=1&b=2","header1=1&header2=2"
+    "title2","/path2","c=1"
+    "title3","/path3",,"header1=1&header2=2"
+    "title4","/path4"
+
+Note
+----
+
+* 後方のカラムは省略することができます
+
+
+config
+======
+
+Usage
+-----
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.csv
+
+入力ファイルはtab区切りのcsvでエンコーディングはEUC-JP
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.csv
+      config:
+        encoding: euc-jp
+        dialect: excel-tab
+
+Definition
+----------
+
+.. csv-table::
+   :header: "キー", "型", "デフォルト値", "説明", "例"
+   :widths: 15, 15, 15, 40, 15
+
+   encoding, string, utf-8, 読みこみファイルのエンコーディング, euc-jp
+   dialect,  string, excel, csv読みこみの方言, [1]_
+
+.. [1]
+
+    dialectの有効値は以下(2017/09/13現在)
+    
+    * excel
+    * excel-tab
+    * unix
 
 
 ======
