@@ -59,10 +59,10 @@ Definition
 ----------
 
 .. csv-table::
-   :header: "キー", "型", "デフォルト値", "説明", "例"
-   :widths: 15, 15, 15, 40, 15
+   :header: "キー", "型", "説明", "例", "default"
+   :widths: 15, 15, 40, 15, 15
 
-   encoding, string, utf-8, 読みこみファイルのエンコーディング, euc-jp
+   encoding, string, 読みこみファイルのエンコーディング, euc-jp, utf-8
 
 
 ===
@@ -79,13 +79,13 @@ Definition
 ----------
 
 .. csv-table::
-   :header: "Col", "型", "デフォルト値", "説明", "例"
-   :widths: 5, 15, 15, 30, 35
+   :header: "Col", "型", "説明", "例", "default"
+   :widths: 5, 15, 30, 35, 15
 
-   1, string, , タイトル, ex1
-   2, string, , path, /api
-   3, string, , query, a=1&b=2
-   4, string, , header, header1=1&header2=2
+   1, string, タイトル, ex1, 
+   2, string, path, /api, 
+   3, string, query, a=1&b=2, 
+   4, string, header, header1=1&header2=2, 
 
 
 Example
@@ -127,11 +127,11 @@ Definition
 ----------
 
 .. csv-table::
-   :header: "キー", "型", "デフォルト値", "説明", "例"
-   :widths: 15, 15, 15, 40, 15
+   :header: "キー", "型", "説明", "例", "default"
+   :widths: 15, 15, 40, 15, 15
 
-   encoding, string, utf-8, 読みこみファイルのエンコーディング, euc-jp
-   dialect,  string, excel, csv読みこみの方言, [1]_
+   encoding, string, 読みこみファイルのエンコーディング, euc-jp, utf-8
+   dialect,  string, csv読みこみの方言, [1]_, excel
 
 .. [1]
 
