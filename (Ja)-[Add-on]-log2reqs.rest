@@ -1,11 +1,14 @@
+.. section-numbering::
 .. contents::
 
+=======
 Summary
 =======
 
 任意のFormatで記載されたリクエストを、Jumeaux内部で使用する形式(Request型)に変換します。
 
 
+=====
 plain
 =====
 
@@ -13,15 +16,15 @@ plain
 | 要件が単純な場合に適しています。
 
 Input file format
------------------
+=================
 
 Definition
-++++++++++
+----------
 
 各行にリクエストURLのpathとqueryを記載します。
 
 Example
-+++++++
+-------
 
 .. code::
 
@@ -29,15 +32,15 @@ Example
     /api/path2?key=hoge
 
 Restrictions
-++++++++++++
+------------
 
 * pathとquery以外のパラメータは設定できません
 
 config
-------
+======
 
 Usage
-+++++
+-----
 
 .. code:: yml
 
@@ -46,7 +49,7 @@ Usage
         encoding: euc-jp
 
 Definition
-++++++++++
+----------
 
 .. csv-table::
    :header: "キー", "型", "デフォルト値", "説明", "例"
@@ -55,6 +58,7 @@ Definition
    encoding, string, utf-8, 読みこみファイルのエンコーディング, euc-jp
 
 
+======
 Source
 ======
 
