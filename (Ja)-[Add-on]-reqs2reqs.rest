@@ -56,7 +56,7 @@ Definition
    * - reqs
      - list[Request]
      - リクエスト群
-     - Requestの定義は [request]_ を参照
+     - Requestの定義は
      - なし(必須)
    * - location
      - string
