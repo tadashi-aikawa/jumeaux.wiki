@@ -1,12 +1,9 @@
-.. section-numbering::
-.. contents::
-
-=======
-Summary
-=======
-
 任意のFormatで記載されたリクエストを、Jumeaux内部で使用する形式(Request型)に変換します。
 
+https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/log2reqs
+
+.. section-numbering::
+.. contents::
 
 =====
 plain
@@ -142,14 +139,6 @@ Definition
     * unix
 
 
-
-
-
-
-
-
-
-
 ====
 json
 ====
@@ -247,23 +236,99 @@ Definition
    encoding, string, 読みこみファイルのエンコーディング, euc-jp, utf-8
 
 
+====
+yaml
+====
+
+| YAML入力形式に対応しています。
+| 全ての項目を指定することができます。
+
+Input file format
+=================
+
+Definition
+----------
+
+.. list-table::
+   :widths: 15, 15, 25, 45, 10
+   :header-rows: 1
+
+   * - キー
+     - 型
+     - 説明
+     - 例
+     - 必須
+   * - name
+     - string
+     - 名前
+     - title
+     -
+   * - path
+     - string
+     - path
+     - /api
+     - O
+   * - qs
+     - dict[list]
+     - query
+     - | a: [1]
+       | b: [2, 3]
+     -
+   * - headers
+     - dict
+     - header
+     - | header1: 1
+       | header2: 2
+     -
 
 
+Example
+-------
+
+.. code:: yaml
+
+    - name: title1
+      path: /api1
+      qs:
+        a: [1]
+        b: [2, 3]
+      header:
+        header1: 1
+        header2: 2
+    - path: /api2
 
 
+config
+======
+
+Usage
+-----
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.yaml
+
+入力ファイルのエンコーディングはEUC-JP
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.yaml
+      config:
+        encoding: euc-jp
 
 
+Definition
+----------
 
+.. csv-table::
+   :header: "キー", "型", "説明", "例", "default"
+   :widths: 15, 15, 50, 15, 15
 
-
-
-
-
-
+   encoding, string, 読みこみファイルのエンコーディング, euc-jp, utf-8
 
 
 ======
-Source
+apache
 ======
 
-https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/log2reqs
+**This add-on is deprecated, you shouldn't use it!**
