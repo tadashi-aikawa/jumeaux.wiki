@@ -60,7 +60,7 @@ Definition
 
 .. csv-table::
    :header: "キー", "型", "説明", "例", "default"
-   :widths: 15, 15, 40, 15, 15
+   :widths: 15, 15, 50, 15, 15
 
    encoding, string, 読みこみファイルのエンコーディング, euc-jp, utf-8
 
@@ -82,7 +82,7 @@ Definition
    :header: "Col", "型", "説明", "例", "default"
    :widths: 5, 15, 30, 35, 15
 
-   1, string, タイトル, ex1, 
+   1, string, 名前, ex1, 
    2, string, path, /api, 
    3, string, query, a=1&b=2, 
    4, string, header, header1=1&header2=2, 
@@ -128,7 +128,7 @@ Definition
 
 .. csv-table::
    :header: "キー", "型", "説明", "例", "default"
-   :widths: 15, 15, 40, 15, 15
+   :widths: 15, 15, 50, 15, 15
 
    encoding, string, 読みこみファイルのエンコーディング, euc-jp, utf-8
    dialect,  string, csv読みこみの方言, [1]_, excel
@@ -140,6 +140,126 @@ Definition
     * excel
     * excel-tab
     * unix
+
+
+
+
+
+
+
+
+
+
+====
+json
+====
+
+| JSON入力形式に対応しています。
+| 全ての項目を指定することができます。
+
+Input file format
+=================
+
+Definition
+----------
+
+.. list-table::
+   :widths: 15, 15, 25, 45, 10
+   :header-rows: 1
+
+   * - キー
+     - 型
+     - 説明
+     - 例
+     - 必須
+   * - name
+     - string
+     - 名前
+     - title
+     -
+   * - path
+     - string
+     - path
+     - /api
+     - O
+   * - qs
+     - dict[list]
+     - query
+     - `{"a": [1], "b": [2, 3]}`
+     -
+   * - headers
+     - dict
+     - header
+     - `{"header1": 1, "header2": 2}`
+     -
+
+
+Example
+-------
+
+.. code::
+
+    [
+        {
+            "name": "title1",
+            "path": "/api1",
+            "qs": {
+                "a": [1],
+                "b": [2, 3]
+            },
+            "header": {
+                "header1": 1,
+                "header2": 2
+            }
+        },
+        {
+            "path": "/api2"
+        }
+    ]
+
+
+config
+======
+
+Usage
+-----
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.json
+
+入力ファイルのエンコーディングはEUC-JP
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.json
+      config:
+        encoding: euc-jp
+
+
+Definition
+----------
+
+.. csv-table::
+   :header: "キー", "型", "説明", "例", "default"
+   :widths: 15, 15, 50, 15, 15
+
+   encoding, string, 読みこみファイルのエンコーディング, euc-jp, utf-8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ======
