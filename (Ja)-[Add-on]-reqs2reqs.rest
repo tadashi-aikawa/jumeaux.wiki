@@ -1,4 +1,4 @@
-リクエストの内容を追加/変更/削除します。 [request]
+リクエストの内容を追加/変更/削除します。
 
 https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/reqs2reqs
 
@@ -56,7 +56,7 @@ Definition
    * - reqs
      - list[Request]
      - リクエスト群
-     - Requestの定義は
+     - |def_request|
      - なし(必須)
    * - location
      - string
@@ -66,4 +66,5 @@ Definition
      - head
 
 
-.. [request]_ https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-log2reqs#id18
+.. |def_request| replace:: Requestの定義は こちら_
+.. _こちら: https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-log2reqs#id18
