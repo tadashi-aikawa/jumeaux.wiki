@@ -15,7 +15,7 @@ Add-on specifications
 
 | アドオンレイヤー | English | Japanese | アドオンレイヤーの概要                          |
 |------------------|---------|----------|-------------------------------------------------|
-| log2reqs         |  TODO   |   TODO   | 任意のFormatをリクエスト形式に変換する          |
+| log2reqs         |  TODO   |   [SHOW](https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-log2reqs)   | 任意のFormatをリクエスト形式に変換する          |
 | reqs2reqs        |  TODO   |   TODO   | リクエスト形式を同し形式の別の値に変換する      |
 | res2res          |  TODO   |   TODO   | APIレスポンスを同じ形式の別の値に変換する       |
 | res2dict         |  TODO   |   TODO   | APIレスポンスを差分比較で利用するdictに変換する |
