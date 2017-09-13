@@ -1,7 +1,7 @@
 Jumeaux Documentation
 =====================
 
-* アドオン
+* Add-on
     - Summary
       - English (TODO)
       - Japanese
