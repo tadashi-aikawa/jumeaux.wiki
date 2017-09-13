@@ -1,0 +1,61 @@
+.. contents::
+
+Summary
+=======
+
+任意のFormatで記載されたリクエストを、Jumeaux内部で使用する形式(Request型)に変換します。
+
+
+plain
+=====
+
+最もシンプルな入力形式に対応しています。 |
+要件が単純な場合に適しています。
+
+Input file
+----------
+
+Definition
+++++++++++
+
+各行にリクエストURLのpathとqueryを記載します。
+
+Example
++++++++
+
+.. code::
+
+    /api/path
+    /api/path2?key=hoge
+
+Restrictions
+++++++++++++
+
+* pathとquery以外のパラメータは設定できません
+
+config
+------
+
+Usage
++++++
+
+.. code:: yml
+
+    - name: jumeaux.addons.log2reqs.plain
+      config:
+        encoding: euc-jp
+
+Definition
+++++++++++
+
+.. csv-table::
+   :header: "キー", "型", "デフォルト値", "説明", "例"
+   :widths: 15, 15, 15, 40, 15
+
+   encoding, string, utf-8, 読みこみファイルのエンコーディング, euc-jp
+
+
+Source
+======
+
+https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/log2reqs
