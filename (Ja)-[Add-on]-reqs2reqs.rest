@@ -1,4 +1,4 @@
-リクエストの内容を追加/変更/削除します。
+リクエストの内容を追加/変更/削除します。 [request]_
 
 https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/reqs2reqs
 
