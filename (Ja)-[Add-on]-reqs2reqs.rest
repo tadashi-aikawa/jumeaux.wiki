@@ -1,4 +1,4 @@
-リクエストの内容を追加/変更/削除します。 [request]_
+リクエストの内容を追加/変更/削除します。 [request]
 
 https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/reqs2reqs
 
@@ -66,4 +66,4 @@ Definition
      - head
 
 
-.. [request] https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-log2reqs#id18
+.. [request]_ https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-log2reqs#id18
