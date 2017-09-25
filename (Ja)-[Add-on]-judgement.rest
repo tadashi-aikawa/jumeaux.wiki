@@ -55,6 +55,8 @@ Usage
         - title: タイトルにcheckを含む場合は全階層のdebugとurlを無視
           conditions:
             - name: .*check.*
+              image: http://hoge.png
+              link: http://hoge.html
               removed:
                 - .*<'(debug|url)'>.*
 
