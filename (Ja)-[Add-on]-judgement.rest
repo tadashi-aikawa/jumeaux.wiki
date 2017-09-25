@@ -141,17 +141,17 @@ Condition
      - list[string]
      - 追加されていても無視するプロパティの正規表現リスト(完全一致)
      - | - root<'id'>
-       | - root<'items'><\d+><'id'>] 
+       | - root<'items'><\d+><'id'>
      - 
    * - changed
      - list[string]
      - 値が変更されていても無視するプロパティの正規表現リスト(完全一致)
      - | - root<'id'>
-       | - root<'items'><\d+><'id'>] 
+       | - root<'items'><\d+><'id'>
      - 
    * - removed
      - list[string]
      - 削除されていても無視するプロパティの正規表現リスト(完全一致)
      - | - root<'id'>
-       | - root<'items'><\d+><'id'>] 
+       | - root<'items'><\d+><'id'>
      - 
