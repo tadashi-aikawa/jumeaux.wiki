@@ -37,7 +37,7 @@ Usage
           conditions:
             - path: /api1
               changed:
-                - root<'items'><\d+>.id
+                - root<'items'><\d+><'id'>
 
 * pathが ``/api`` から始まる ``id`` は追加されていても無視する
 * nameに ``check`` を含む ``debug`` または ``url`` は削除されていても無視する
@@ -52,11 +52,11 @@ Usage
             - path: /api.*
               added:
                 - root<'id'>
-        - title: タイトルにcheckを含む場合はdebugとurlを無視
+        - title: タイトルにcheckを含む場合は全階層のdebugとurlを無視
           conditions:
             - name: .*check.*
               removed:
-                - root<'(debug|url)'>
+                - .*<'(debug|url)'>.*
 
 Definition
 ----------
@@ -76,11 +76,9 @@ Root
    * - ignores
      - list[`Ignore <#ignore>`_]
      - 無視設定
-     - 
+     - ※ Ignoreを参照
      - なし(必須)
 
-
-.. #ignore:
 
 Ignore
 ++++++
@@ -102,7 +100,7 @@ Ignore
    * - conditions
      - list[Condition]
      - 本設定を反映させるRequestの条件
-     - 
+     - ※ Conditionを参照
      - なし(必須)
    * - image
      - string
@@ -114,8 +112,6 @@ Ignore
      - 参考URL (Jumeaux Viewerでリンクが生成される)
      - https://reference.html
      - 
-
-.. #condition:
 
 Condition
 +++++++++
@@ -157,5 +153,3 @@ Condition
      - | - root<'id'>
        | - root<'items'><\d+><'id'>] 
      - 
-
-.. |def_request| replace:: Requestの定義は こちら_
