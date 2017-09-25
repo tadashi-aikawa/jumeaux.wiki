@@ -1,4 +1,4 @@
-レスポンスから変換したdict同士を比較し、判定ステータスを決定します。
+プロパティ差分情報を元に ステータス(Same/Different)を決定します。
 
 https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/judgement
 
