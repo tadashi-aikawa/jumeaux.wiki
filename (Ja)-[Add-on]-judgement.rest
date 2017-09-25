@@ -74,13 +74,13 @@ Root
      - 例
      - default
    * - ignores
-     - list[`Ignore <_ignore>`_]
+     - list[`Ignore <#ignore>`_]
      - 無視設定
      - 
      - なし(必須)
 
 
-.. _ignore:
+.. #ignore:
 
 Ignore
 ++++++
@@ -115,7 +115,7 @@ Ignore
      - https://reference.html
      - 
 
-.. _condition:
+.. #condition:
 
 Condition
 +++++++++
@@ -159,4 +159,3 @@ Condition
      - 
 
 .. |def_request| replace:: Requestの定義は こちら_
-.. _こちら: https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-log2reqs#id18
