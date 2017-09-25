@@ -155,3 +155,7 @@ Condition
      - | - root<'id'>
        | - root<'items'><\d+><'id'>
      - 
+
+.. note::
+
+  ``added`` / ``changed`` / ``removed`` で指定するプロパティは文字列の場合シングルコーテーションを付けて下さい。数字には付けないで下さい。
