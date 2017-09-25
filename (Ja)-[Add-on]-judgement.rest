@@ -74,7 +74,7 @@ Root
      - 例
      - default
    * - ignores
-     - list[`Ignore <_ignore>`_]
+     - list[:ref:`Ignore <_ignore>`_]
      - 無視設定
      - 
      - なし(必須)
