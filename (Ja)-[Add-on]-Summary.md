@@ -19,7 +19,7 @@ Add-on specifications
 | reqs2reqs        |  TODO   |   TODO   | リクエスト形式を同し形式の別の値に変換する      |
 | res2res          |  TODO   |   TODO   | APIレスポンスを同じ形式の別の値に変換する       |
 | res2dict         |  TODO   |   TODO   | APIレスポンスを差分比較で利用するdictに変換する |
-| judgement        |  TODO   |   TODO   | dict同士を比較して判定ステータスを決定する      |
+| judgement        |  TODO   |   [SHOW](https://github.com/tadashi-aikawa/jumeaux/wiki/(Ja)-[Add-on]-judgement)   | dict同士を比較して判定ステータスを決定する      |
 | store_criterion  |  TODO   |   TODO   | APIレスポンスを保存する基準を決定する           |
 | dump             |  TODO   |   TODO   | APIレスポンスを保存前に加工する                 |
 | did_challenge    |  TODO   |   TODO   | 次のchallengeに移る前に処理をする               |
