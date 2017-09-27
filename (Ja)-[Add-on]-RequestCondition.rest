@@ -1,0 +1,102 @@
+requestの絞込を設定するため必要なRequestConditionの定義です。
+
+https://github.com/tadashi-aikawa/jumeaux/blob/master/jumeaux/addons/conditions.py
+
+.. section-numbering::
+.. contents::
+
+
+=====
+Usage
+=====
+
+
+
+==========
+Definition
+==========
+
+
+RequestCondition
+================
+
+
+.. list-table::
+   :widths: 15, 15, 20, 45, 15
+   :header-rows: 1
+
+   * - キー
+     - 型
+     - 説明
+     - 例
+     - default
+   * - name
+     - Matchers
+     - nameの検索条件
+     - ``Matchers`` を参照
+     - 
+   * - path
+     - Matchers
+     - pathの検索条件
+     - ``Matchers`` を参照
+     - 
+   * - and_or
+     - string
+     - ``name`` と ``path`` をAND/OR条件どちらとみなすか
+     - | * and
+       | * or
+     - and
+
+
+Matchers
+========
+
+.. list-table::
+   :widths: 15, 15, 20, 45, 15
+   :header-rows: 1
+
+   * - キー
+     - 型
+     - 説明
+     - 例
+     - default
+   * - items
+     - list[Matcher]
+     - マッチング条件のリスト
+     - ``Matcher`` を参照
+     - 
+   * - and_or
+     - string
+     - ``name`` と ``path`` をAND/OR条件どちらとみなすか
+     - | * and
+       | * or
+     - and
+   * - negative
+     - bool
+     - 否定条件かどうか
+     - true
+     - false
+
+
+Matcher
+=======
+
+.. list-table::
+   :widths: 15, 15, 20, 45, 15
+   :header-rows: 1
+
+   * - キー
+     - 型
+     - 説明
+     - 例
+     - default
+   * - regexp
+     - string
+     - 完全一致の正規表現
+     - ``same\d{0-2}.*``
+     - なし(必須)
+   * - negative
+     - bool
+     - 否定条件かどうか
+     - true
+     - false
