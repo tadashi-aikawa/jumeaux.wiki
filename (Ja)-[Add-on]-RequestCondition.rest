@@ -10,6 +10,39 @@ https://github.com/tadashi-aikawa/jumeaux/blob/master/jumeaux/addons/conditions.
 Usage
 =====
 
+シンプルな条件
+=============
+
+pathが ``/traffic`` と一致するもの
+
+.. code:: yml
+
+    path:
+      items:
+        - regexp: /traffic
+
+複雑な条件
+=========
+
+以下のいずれかを満たすもの
+
+* nameにignoreを含まない もしくは nameがignoreを含んでもjumeauxから始まるもの
+* pathにjumeauxを含み、ignoreを含まないもの
+
+.. code:: yml
+
+    name:
+      items:
+        - regexp: .*ignore.*
+          negative: true
+        - regexp: jumeaux.+
+      and_or: or
+    path:
+      items:
+        - regexp: .*jumeaux.*
+        - regexp: .*ignore.*
+          negative: true
+    and_or: or
 
 
 ==========
