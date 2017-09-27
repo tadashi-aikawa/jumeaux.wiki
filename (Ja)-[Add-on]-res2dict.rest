@@ -1,0 +1,158 @@
+APIレスポンスを差分比較で利用するdictに変換する
+
+https://github.com/tadashi-aikawa/jumeaux/tree/master/jumeaux/addons/res2dict
+
+.. section-numbering::
+.. contents::
+
+====
+json
+====
+
+JSONレスポンスをdictに変換します。
+
+
+config
+======
+
+Usage
+-----
+
+レスポンスがJSONの場合dictに変換する
+++++++++++++++++++++++++++++++++++++
+
+.. code:: yml
+
+    - name: jumeaux.addons.res2dict.json
+
+
+レスポンスをEUC-JPと決めつけて dictに変換する
++++++++++++++++++++++++++++++++++++++++++++++
+
+.. code:: yml
+
+    - name: jumeaux.addons.res2dict.json
+      config:
+        force_encoding: euc-jp
+
+
+既に解析済み or JSONではない場合でも変換する
+++++++++++++++++++++++++++++++++++++++++++++
+
+.. code:: yml
+
+    - name: jumeaux.addons.res2dict.json
+      config:
+        force: True
+
+
+
+Definition
+----------
+
+
+.. list-table::
+   :widths: 15, 15, 45, 20, 15
+   :header-rows: 1
+
+   * - キー
+     - 型
+     - 説明
+     - 例
+     - default
+   * - force
+     - bool
+     - | 下記ケースでも強制的に変換するか
+       | * content-typeがJSONで無い場合
+       | * 既に変換済みの場合
+     - True
+     - False
+   * - force_encoding
+     - string
+     - レスポンスヘッダを無視してエンコーディングを強制する
+     - euc-jp
+     - 
+
+.. note::
+
+    対応しているcontent-typeは以下になります。
+
+    * ``text/json``
+    * ``application/json``
+
+
+
+===
+xml
+===
+
+XMLレスポンスをdictに変換します。
+
+
+config
+======
+
+Usage
+-----
+
+レスポンスがXMLの場合dictに変換する
++++++++++++++++++++++++++++++++++++
+
+.. code:: yml
+
+    - name: jumeaux.addons.res2dict.xml
+
+
+レスポンスをEUC-JPと決めつけて dictに変換する
++++++++++++++++++++++++++++++++++++++++++++++
+
+.. code:: yml
+
+    - name: jumeaux.addons.res2dict.xml
+      config:
+        force_encoding: euc-jp
+
+
+既に解析済み or XMLではない場合でも変換する
++++++++++++++++++++++++++++++++++++++++++++
+
+.. code:: yml
+
+    - name: jumeaux.addons.res2dict.xml
+      config:
+        force: True
+
+
+
+Definition
+----------
+
+
+.. list-table::
+    :widths: 15, 15, 45, 20, 15
+    :header-rows: 1
+
+    * - キー
+      - 型
+      - 説明
+      - 例
+      - default
+    * - force
+      - bool
+      - | 下記ケースでも強制的に変換するか
+        | * content-typeがXMLで無い場合
+        | * 既に変換済みの場合
+      - True
+      - False
+    * - force_encoding
+      - string
+      - レスポンスヘッダを無視してエンコーディングを強制する
+      - euc-jp
+      - 
+
+.. note::
+
+    対応しているcontent-typeは以下になります。
+
+    * ``text/xml``
+    * ``application/xml``
